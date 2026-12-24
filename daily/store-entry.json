@@ -1,0 +1,105 @@
+{
+  "slug": "cortex-daily",
+  "repo": "IEver3st/cortex-daily",
+  "name": "Cortex Daily",
+  "tag": "Playtime Daily Rewards Calendar",
+  "created": "2026-12-08T20:52:49Z",
+  "frameworks": [
+    "standalone",
+    "qbox",
+    "qbcore",
+    "esx"
+  ],
+  "requires": [
+    "cortex-library"
+  ],
+  "media": [
+    "https://raw.githubusercontent.com/IEver3st/gsd-tebex-media/418adc4f1fd3806842fa2872d7fe8bb397e14d80/daily/card.jpg",
+    "https://raw.githubusercontent.com/IEver3st/gsd-tebex-media/418adc4f1fd3806842fa2872d7fe8bb397e14d80/daily/thumbnail-discord-tebex.gif",
+    "https://raw.githubusercontent.com/IEver3st/gsd-tebex-media/418adc4f1fd3806842fa2872d7fe8bb397e14d80/daily/calendar.gif",
+    "https://raw.githubusercontent.com/IEver3st/gsd-tebex-media/418adc4f1fd3806842fa2872d7fe8bb397e14d80/daily/drive.gif",
+    "https://raw.githubusercontent.com/IEver3st/gsd-tebex-media/418adc4f1fd3806842fa2872d7fe8bb397e14d80/daily/mystery.gif",
+    "https://raw.githubusercontent.com/IEver3st/gsd-tebex-media/418adc4f1fd3806842fa2872d7fe8bb397e14d80/daily/month.gif"
+  ],
+  "lead": "After fifteen active minutes, a coin prompt appears at the bottom of the screen when the player is out of combat or menus so one key claims the daily reward. /daily opens a repeating 30-day calendar using your server's own inventory images.",
+  "stats": [
+    {
+      "value": "30 days",
+      "label": "Year-round loop"
+    },
+    {
+      "value": "15 min",
+      "label": "Default playtime"
+    },
+    {
+      "value": "0.00 ms",
+      "label": "Idle resmon"
+    }
+  ],
+  "sections": [
+    {
+      "kicker": "How it works",
+      "title": "Daily rewards that run all year",
+      "features": [
+        {
+          "title": "Earned through real play",
+          "text": "Fifteen minutes of active play unlocks the day by default. Staying idle or sitting as a passenger for 10 minutes stops the timer, or set minutesToUnlock to 0 for join rewards."
+        },
+        {
+          "title": "Waits for a quiet moment",
+          "text": "Nothing interrupts a fight, menu, cutscene, progress bar, or fast drive. Coins rise at the bottom once things slow down and slide away if ignored."
+        },
+        {
+          "title": "30-day calendar in /daily",
+          "text": "Browse the whole month across seven-day rows with a filled progress path and check badges over claimed art. The side panel shows how many days remain until the next big reward."
+        },
+        {
+          "title": "Uses your inventory's item pictures",
+          "text": "Items, weapons, and cash coins pull images directly from supported inventories with nothing to copy. Point Display.imagePath to a custom folder if you use a different inventory."
+        },
+        {
+          "title": "Mystery days flip to reveal the prize",
+          "text": "Mystery rewards stay hidden behind a question mark until claimed. One key flips the coin on screen to show what the player won."
+        },
+        {
+          "title": "Bonus tracks and redeemable codes",
+          "text": "Give supporters, jobs, gangs, or players using /dailycode extra rewards that pay out in the same claim."
+        },
+        {
+          "title": "Missing a day does not reset you",
+          "text": "By default players keep their place in the calendar when they miss a day. Any earned day left unclaimed pays out automatically with the next one."
+        },
+        {
+          "title": "Dated events when you want them",
+          "text": "Flip Config.Cycle.mode to 'season' to run a timed event with its own reward list. A 21-day Winter Run is included as a template to copy."
+        }
+      ]
+    },
+    {
+      "kicker": "Technical details",
+      "title": "Frameworks, commands and setup",
+      "specs": [
+        {
+          "name": "Requires",
+          "value": "OneSync and free Cortex Library 4.1.0 or newer. oxmysql is optional; without it, Cortex Daily saves progress to server KVP."
+        },
+        {
+          "name": "Frameworks",
+          "value": "Auto-detects Qbox, QBCore, ESX or ox_core, or runs standalone. Tested in game on Qbox with ox_inventory and standalone; QBCore, ESX and ox_core bridges are included but untested."
+        },
+        {
+          "name": "Commands",
+          "value": "/daily opens and closes the calendar (bindable in FiveM key bindings), /dailycode redeems track codes, and /dailyadmin handles staff checks, grants, and codes."
+        },
+        {
+          "name": "Performance",
+          "value": "Measured on a Qbox test server: 0.00 ms hidden and 0.04 ms with /daily open."
+        },
+        {
+          "name": "License",
+          "value": "Free download on GitHub under the Cortex Free Use License. Full readable source included with no escrow."
+        }
+      ]
+    }
+  ]
+}
